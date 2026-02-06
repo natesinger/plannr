@@ -1,0 +1,16 @@
+[workspace]
+authors = ["Nate Singer <nathaniel@singer.cloud>"]
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+name = "python"
+version = "1.0.0"
+
+[tasks]
+test = "pytest"
+lint = "ruff check ."
+format = "ruff format ."
+
+[dependencies]
+python = "==3.14"
+pytest = "*"
+ruff = "*"
